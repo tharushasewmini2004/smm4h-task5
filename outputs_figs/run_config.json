@@ -1,0 +1,49 @@
+{
+  "seed": 42,
+  "python": "3.13.16",
+  "model_checkpoint": "roberta-base",
+  "tokenizer": "roberta-base",
+  "hyperparameters": {
+    "max_length": 128,
+    "batch_size": 16,
+    "epochs": 4,
+    "optimizer": "adamw_torch",
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "lr_scheduler": "linear",
+    "seed": 42,
+    "fp16": true
+  },
+  "learning_rate_grid": [
+    1e-05,
+    2e-05,
+    3e-05
+  ],
+  "selected_learning_rate": 2e-05,
+  "baseline": {
+    "vectorizer": "word(1,2)+char_wb(2,5) TF-IDF, sublinear",
+    "classifier": "LogisticRegression, class_weight=balanced",
+    "selected_C": 0.1
+  },
+  "split": {
+    "train_sub": 3999,
+    "dev": 706,
+    "heldout_val": 374,
+    "dev_fraction": 0.15,
+    "stratified": true
+  },
+  "preprocessing": [
+    "1. Strip CSV wrapping quotes and un-escape doubled quotes",
+    "2. Decode HTML entities (&amp; -> &)",
+    "3. Replace URLs with HTTPURL",
+    "4. Replace @mentions with @USER and collapse repeated @USER",
+    "5. Collapse whitespace / newlines, strip ends",
+    "6. NOT removed: emojis, hashtags, punctuation, stop-words, casing (lower-casing only inside TF-IDF)",
+    "7. Train rows: start -> 7118",
+    "7. Train rows: after dropping empty text -> 7112",
+    "7. Train rows: after dropping 97 texts with conflicting labels (ambiguous) -> 4994",
+    "7. Train rows: after dropping exact duplicate (text, label) rows -> 4732",
+    "7. Train rows: after removing 27 texts that also appear in val (leakage) -> 4705"
+  ],
+  "gpu": "Tesla T4"
+}

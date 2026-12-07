@@ -1,0 +1,5 @@
+,n_words,n_words,n_words,n_words,n_words,n_chars,n_chars,n_chars,n_chars,n_chars
+,mean,median,std,min,max,mean,median,std,min,max
+label,,,,,,,,,,
+0,3.8,4.0,0.9,1,7,16.2,17.0,2.5,1,22
+1,3.8,4.0,0.9,1,7,16.0,16.0,2.4,7,22

@@ -1,0 +1,375 @@
+tweet_id,text,text_clean,label,pred_transformer,prob_transformer,pred_baseline,prob_baseline
+12653237265702,Mom Finds Secre,Mom Finds Secre,0,0,0.0208,0,0.4225
+12541809616229,I hope our child h,I hope our child h,0,0,0.1074,0,0.4319
+80033638539988,Blind Girl With Au,Blind Girl With Au,0,0,0.0125,0,0.3596
+11079483181501,@amyschumer w,@USER w,1,0,0.3827,0,0.4744
+14383203135114,@robbystarbuck,@USER,0,0,0.3428,1,0.5275
+13966006013881,She understands,She understands,0,0,0.2484,0,0.4088
+12328419554842,@NotEdelweiss Y,@USER Y,0,0,0.1466,1,0.5189
+11084801922535,I’ve been blocked,I’ve been blocked,0,0,0.0413,0,0.4379
+10686269199969,Of course everyo,Of course everyo,0,0,0.1046,0,0.4947
+95631394207414,There’s a little kid,There’s a little kid,0,0,0.0144,0,0.4273
+94177726355674,Sometimes my jo,Sometimes my jo,0,1,0.873,1,0.5719
+12114631703191,Yes. My son's AD,Yes. My son's AD,1,1,0.9338,1,0.6375
+10015970843012,So after all these,So after all these,1,1,0.8056,1,0.5074
+96271674477424,Okay let's get one,Okay let's get one,0,0,0.45,0,0.4742
+34138830372093,ll you about the s,ll you about the s,0,0,0.4242,0,0.4336
+14601290514615,@DaniLeigh I’m g,@USER I’m g,0,0,0.4758,0,0.4005
+12532929508781,I saw a tweet whe,I saw a tweet whe,0,0,0.0219,0,0.3722
+12977382150302,@andypam11 @,@USER @,0,0,0.4243,1,0.5188
+13627195393859,Dear Care and F,Dear Care and F,0,1,0.7038,0,0.4963
+10963318685621,I actually cannot,I actually cannot,0,0,0.187,0,0.4579
+11962533645283,@2Cadenas_ I b,@USER I b,0,0,0.0279,0,0.3673
+92391855371943,@kols_momma I,@USER I,0,0,0.0232,0,0.3857
+49957035067889,@ClassyIAm I m,@USER I m,1,0,0.0537,0,0.436
+13781738364414,Are you watching,Are you watching,1,0,0.0551,0,0.4408
+12387894797684,@Ajkmac1 @Ge,@USER,0,0,0.3428,1,0.5275
+14222494050596,My brother wants,My brother wants,1,0,0.0107,0,0.3852
+11208527736569,@bbnvee Hones,@USER Hones,0,1,0.5751,1,0.5234
+13819596097920,@dalybeauty I've,@USER I've,0,0,0.0381,0,0.3816
+11112133835404,I don’t understan,I don’t understan,0,0,0.0553,0,0.4287
+13906295813596,Love this essay b,Love this essay b,0,0,0.2112,0,0.3836
+13413777067269,@JunkieYetFunk,@USER,0,0,0.3428,1,0.5275
+41431366002751,@JustineSacco6,@USER,0,0,0.3428,1,0.5275
+97659399561781,"Today, I hate aut","Today, I hate aut",1,1,0.6153,1,0.5651
+12422816588348,I've been making,I've been making,0,0,0.3702,0,0.4776
+12533887278057,@paigehennekam,@USER,0,0,0.3428,1,0.5275
+14066127413145,https://t.co/mKLljG,HTTPURL,0,0,0.041,0,0.4569
+13708976011558,Hey @IzdiharJam,Hey @USER,0,1,0.7705,0,0.4984
+11076279483860,@Kokomothegre,@USER,1,0,0.3428,1,0.5275
+11486537746483,Can you imagine,Can you imagine,0,0,0.0946,0,0.4462
+11508712599804,i myself had to ed,i myself had to ed,1,0,0.3707,0,0.493
+10747445844696,"Now, if he is autis","Now, if he is autis",0,0,0.0327,0,0.4175
+10708631897793,@MelissaBeagle,@USER,0,0,0.3428,1,0.5275
+14380768392815,[NEXT] #DrsNote,[NEXT] #DrsNote,0,0,0.1035,0,0.4649
+12660326417881,We should definit,We should definit,0,0,0.2077,1,0.5372
+11440312561637,"""""""I'm a stay at hom""","""I'm a stay at hom",0,0,0.0112,0,0.4422
+12937456430942,Ken just spelled h,Ken just spelled h,1,0,0.0268,0,0.4896
+13069363713791,I'm black with an,I'm black with an,0,0,0.0809,0,0.3783
+11676183790642,@maggie_kierl G,@USER G,0,0,0.1785,0,0.4624
+14146400684599,@mx_visions We,@USER We,0,0,0.0383,1,0.5197
+12907489935390,@medusaisms I,@USER I,0,0,0.0232,0,0.3857
+75256984700381,• I've had asthma,• I've had asthma,0,0,0.0335,0,0.4715
+68812558786970,@bythesheetstor,@USER,0,0,0.3428,1,0.5275
+14202402668630,Watching the ass,Watching the ass,0,0,0.1657,0,0.4046
+13650187217569,@pulte I have an,@USER I have an,1,0,0.2655,0,0.4415
+95491198169329,@OddeTee @kA,@USER,0,0,0.3428,1,0.5275
+11999883311966,If you are sick thi,If you are sick thi,1,0,0.4345,0,0.409
+13408213476650,Finally got my res,Finally got my res,1,1,0.8743,1,0.5913
+13015296178244,i have a super po,i have a super po,1,0,0.1851,0,0.4472
+13049630652728,Wtff?? There’s ab,Wtff?? There’s ab,0,0,0.1331,0,0.4395
+11725080734470,My mom was tell,My mom was tell,0,0,0.0094,1,0.5184
+14226922147868,@MrrRighttNow A,@USER A,1,0,0.0856,0,0.4911
+13574994292516,My son is in JK a,My son is in JK a,1,0,0.3279,1,0.7478
+12134938873078,@BabesOfLAAA,@USER,1,0,0.3428,1,0.5275
+14337749787349,@Soulful_Justice,@USER,0,0,0.3428,1,0.5275
+12741225169283,I just watched a J,I just watched a J,0,0,0.0118,0,0.3356
+10976550804535,I've always wante,I've always wante,1,0,0.4052,0,0.366
+13144963367087,My son has had a,My son has had a,1,1,0.9258,1,0.8122
+86468736692084,Even if he wasn't,Even if he wasn't,0,0,0.0429,0,0.3727
+11896650640658,I had a project on,I had a project on,0,0,0.1336,0,0.4297
+93010158638644,@ProducerRidley,@USER,1,0,0.3428,1,0.5275
+10361101033367,When your daugh,When your daugh,1,1,0.8245,1,0.5461
+12709307901681,@Ellllllieezz dude,@USER dude,0,0,0.0203,0,0.4596
+93842159131002,@lexxxinthea My,@USER My,0,0,0.4325,1,0.6504
+99255215210612,thinking about my,thinking about my,1,1,0.8599,0,0.4739
+12660803259790,As a sister of a 1,As a sister of a 1,0,0,0.01,0,0.4631
+13206158057975,Being a mother o,Being a mother o,1,1,0.9552,0,0.4412
+11443434709469,I’m literally so ma,I’m literally so ma,0,0,0.2475,0,0.4995
+14118290257823,@deanime_ The,@USER The,0,0,0.3247,0,0.4653
+10095555444813,“I read on Facebo,“I read on Facebo,0,0,0.0089,0,0.367
+10055452151202,People apparentl,People apparentl,0,0,0.1508,0,0.4257
+10117674479705,so i’m sitting with,so i’m sitting with,0,0,0.0159,0,0.444
+12656802076771,@xoniastar She a,@USER She a,0,0,0.0272,0,0.4307
+13356101755925,An update on us,An update on us,0,1,0.6775,1,0.5168
+14802821858988,My poor girl is sic,My poor girl is sic,1,0,0.0255,0,0.4902
+13879268844874,So the cop come,So the cop come,0,0,0.0216,0,0.4228
+14875832907814,The farm that I ta,The farm that I ta,0,0,0.0337,0,0.3364
+13504971427004,I’m not fucking w,I’m not fucking w,1,0,0.0601,0,0.4367
+12707517193836,bitch wtf hows tha,bitch wtf hows tha,1,0,0.0232,0,0.429
+12656288259432,@grumpysteve47,@USER,0,0,0.3428,1,0.5275
+14372533329350,My son is afraid o,My son is afraid o,1,1,0.9018,1,0.7635
+97117368298176,This mom receive,This mom receive,0,0,0.0125,0,0.3618
+12827207162620,It’s taking a lot fo,It’s taking a lot fo,0,1,0.7142,1,0.5615
+12745949745800,Ya boy was diagn,Ya boy was diagn,0,0,0.0291,0,0.4525
+12426559707166,And it’s only beca,And it’s only beca,0,1,0.6075,1,0.5893
+10480188556231,@mattkoz My da,@USER My da,1,0,0.3173,1,0.6212
+14795149940184,When our son wa,When our son wa,1,1,0.918,1,0.5539
+13303511126087,My son has delay,My son has delay,1,1,0.9497,1,0.8047
+13842030940078,@acagoldsmith @,@USER @,1,0,0.4243,1,0.5188
+73334985633343,@iamthemaven @,@USER @,1,0,0.4243,1,0.5188
+13186618985821,Today I found so,Today I found so,0,1,0.6118,1,0.5859
+12802382261044,I'm an autism exp,I'm an autism exp,0,0,0.1715,0,0.41
+14541906378345,@Ohearn22 @A,@USER,0,0,0.3428,1,0.5275
+12188271085098,So #proud of my,So #proud of my,1,1,0.9312,1,0.6122
+92807947794663,this weather got m,this weather got m,1,1,0.6472,1,0.5019
+12987662539857,My dental teache,My dental teache,0,0,0.2214,0,0.4985
+13009649276336,My History profes,My History profes,0,0,0.0332,1,0.5525
+31915155329243,@KailLowry my s,@USER my s,1,0,0.4367,1,0.6587
+11723390091308,It gets really over,It gets really over,1,1,0.6796,1,0.5059
+13650435194888,@IngridDAnderso,@USER,0,0,0.3428,1,0.5275
+13240312755905,"Dude honestly, m","Dude honestly, m",0,0,0.035,0,0.4867
+13218103090493,So my brother ha,So my brother ha,1,0,0.0076,0,0.4632
+12707183538966,So I watched her,So I watched her,0,0,0.022,0,0.3729
+14202281895744,@HushJared Oka,@USER Oka,0,0,0.3167,1,0.5152
+12077147613134,For the past coup,For the past coup,1,0,0.4311,0,0.4876
+13870416860654,@MamaWiki_ @,@USER @,0,0,0.4243,1,0.5188
+11207103136435,I say this ALL the,I say this ALL the,0,0,0.1367,0,0.329
+96199412884542,I freaking love kid,I freaking love kid,0,0,0.0909,0,0.4087
+13852248929462,@DairyContrary7,@USER,0,0,0.3428,1,0.5275
+12401742940151,@korgfal Or like,@USER Or like,1,0,0.1288,0,0.4238
+12052145090377,She baby sat a lit,She baby sat a lit,0,0,0.1395,1,0.5425
+14154364191919,been thinking abo,been thinking abo,0,0,0.3473,0,0.4758
+14045278675355,@JudgeMegapol,@USER,0,0,0.3428,1,0.5275
+12102982455173,@haleymossart @,@USER @,0,0,0.4243,1,0.5188
+12596411790770,@KaneWWE my,@USER my,1,1,0.6222,1,0.6504
+12561796611067,It’s two confirmed,It’s two confirmed,1,1,0.8839,1,0.6016
+11873989862751,@DerrickL I am a,@USER I am a,1,1,0.5143,0,0.4793
+13890407575210,BabyCentre Ema,BabyCentre Ema,1,0,0.2711,1,0.5038
+13980783943115,@markallanbova,@USER,0,0,0.3428,1,0.5275
+13990176581635,@dm_clover My,@USER My,0,0,0.4325,1,0.6504
+12483170627048,@c_eli123 yea i t,@USER yea i t,0,0,0.2149,0,0.4961
+13846023872314,This could possib,This could possib,0,0,0.04,0,0.4213
+14122029793991,My nephew had m,My nephew had m,0,0,0.0097,0,0.4825
+11673638485983,@DrFrancesRya,@USER,0,0,0.3428,1,0.5275
+14344456450966,@SoozUK We w,@USER We w,1,0,0.0373,0,0.4935
+13265009827511,@alpal8123 @jof,@USER,0,0,0.3428,1,0.5275
+11033916460189,@KTremblay64 @,@USER @,0,0,0.4243,1,0.5188
+14127036564917,(I need to get a jo,(I need to get a jo,0,0,0.1186,0,0.4973
+14944969147120,@Mama_Bear_S,@USER,1,0,0.3428,1,0.5275
+10308700893298,@CaraaRaee On,@USER On,0,0,0.3909,1,0.5445
+11140007033309,The girl I'm stayin,The girl I'm stayin,0,0,0.0069,0,0.2838
+12844782890762,Respect to Cam!,Respect to Cam!,0,1,0.5368,0,0.4756
+13284957778665,So an autistic chi,So an autistic chi,0,0,0.0384,0,0.3773
+11438582448022,The stories that’s,The stories that’s,0,0,0.221,0,0.4491
+14113726621488,@smilingrain122,@USER,1,0,0.3428,1,0.5275
+14179900125414,@Madeline_Pine,@USER,0,0,0.3428,1,0.5275
+95706131227361,My clinic:  Wart D,My clinic: Wart D,0,0,0.1166,0,0.4787
+14266175381173,@ZiggyJG After,@USER After,0,0,0.1558,1,0.5316
+12516218102459,I worked with this,I worked with this,0,0,0.0124,0,0.3442
+10597085964963,@kaitlynalecia_x,@USER,0,0,0.3428,1,0.5275
+98192598453753,@sangdosangdid,@USER,0,0,0.3428,1,0.5275
+73093006022033,I liked a @YouTu,I liked a @USER,0,0,0.0177,0,0.3883
+81751821944338,@wickinatorr I ha,@USER I ha,0,0,0.026,0,0.4639
+13841487736983,@mikiebarb It so,@USER It so,1,0,0.2884,1,0.5616
+11605505928608,@ariesgodmothe,@USER,1,0,0.3428,1,0.5275
+12145791991068,i was a little kid m,i was a little kid m,0,0,0.0288,0,0.447
+13528191291248,@hann_morr Gir,@USER Gir,0,0,0.4182,0,0.4261
+13624986711666,@xx_aishaa_xx @,@USER @,0,0,0.4243,1,0.5188
+11930560049567,I am currently sen,I am currently sen,0,0,0.0843,0,0.4889
+91031372542443,I accidentally yell,I accidentally yell,0,0,0.0881,0,0.3374
+12729797809676,@aroundthesun1,@USER,0,0,0.3428,1,0.5275
+13026561495948,@MrsHowardin4,@USER,0,0,0.3428,1,0.5275
+13397889824864,my parents when,my parents when,0,0,0.043,1,0.5025
+12706942725562,If you seen the vi,If you seen the vi,0,0,0.0321,0,0.3802
+99903376684364,@IAmJeffEmmer,@USER,0,0,0.3428,1,0.5275
+13758495780927,Justin just found,Justin just found,0,0,0.0617,0,0.4887
+12392621500040,@eunique I love,@USER I love,1,0,0.2333,0,0.4235
+13439690145953,@NootiNoot02 @,@USER @,1,0,0.4243,1,0.5188
+11398345565787,@LukaKerryn Bu,@USER Bu,0,1,0.5105,0,0.489
+14479279466316,I just really hope,I just really hope,0,0,0.1282,0,0.3994
+12823580275181,I don’t wanna sen,I don’t wanna sen,1,0,0.3287,0,0.4455
+12660624328936,Wtf is happening,Wtf is happening,0,0,0.0825,0,0.4937
+11149849739525,Please go and su,Please go and su,0,0,0.3777,1,0.5227
+13574354286940,My heart dropped,My heart dropped,0,0,0.2847,0,0.4923
+14545664761244,@teerae Broooo,@USER Broooo,0,0,0.409,0,0.4894
+13801519266296,Too many parent,Too many parent,0,1,0.8004,1,0.5082
+12899623897655,My son is only 1,My son is only 1,1,1,0.9096,1,0.7153
+14781569300446,I know I’M vaccin,I know I’M vaccin,1,0,0.1134,0,0.3671
+13809234447123,I've accepted tha,I've accepted tha,0,0,0.1725,0,0.3691
+14941860425718,@CodyElijah1 It’s,@USER It’s,1,0,0.4006,1,0.6423
+14468172867535,@eleonorasfalco,@USER,0,0,0.3428,1,0.5275
+11339680631021,I can’t stop crying,I can’t stop crying,0,0,0.4401,0,0.4292
+13958323549633,@SudiBearArt Ps,@USER Ps,0,1,0.5028,1,0.5146
+12688143397772,Loved how the co,Loved how the co,0,0,0.1145,0,0.4226
+11206359959202,This has been ha,This has been ha,0,1,0.7036,1,0.5804
+12631755572330,@MikuchanNeko,@USER,0,0,0.3428,1,0.5275
+10114947628078,Oh my god I rt’d t,Oh my god I rt’d t,0,0,0.2562,0,0.4386
+13255525932932,My son only eats,My son only eats,1,1,0.8075,1,0.7657
+14100155884334,Peak ADHD hors,Peak ADHD hors,0,0,0.0859,0,0.4066
+10206644284783,MY SON GOT AU,MY SON GOT AU,1,0,0.0112,1,0.7356
+12650386598348,my 5yr old is auti,my 5yr old is auti,1,1,0.9047,1,0.5627
+13034592092001,Police Shot a 13-,Police Shot a 13-,0,0,0.0152,0,0.4193
+13744848882298,As a kid with chro,As a kid with chro,0,0,0.0498,1,0.5211
+10751450096016,this is actually gre,this is actually gre,1,0,0.1249,0,0.4556
+13024959555860,@fbombmomma,@USER,0,0,0.3428,1,0.5275
+14957941010731,My client son is a,My client son is a,0,0,0.0347,1,0.6053
+111551557657375,yo recently got d,yo recently got d,1,0,0.1863,0,0.4636
+14378953036974,@AmyJ_N4 Than,@USER Than,1,0,0.2838,1,0.5265
+14544008774863,My own family no,My own family no,1,0,0.2447,1,0.5383
+11871186572745,I seen such a sad,I seen such a sad,0,0,0.1569,0,0.4133
+13676551016079,my eldest child (w,my eldest child (w,1,1,0.8929,1,0.5218
+12392359503723,I’ve been hospita,I’ve been hospita,0,0,0.1094,0,0.4721
+94657157086837,@2011teenagem,@USER,0,0,0.3428,1,0.5275
+14040219471099,I knew ONE of m,I knew ONE of m,1,0,0.0157,0,0.47
+12585694340814,@MeganKSuter,@USER,0,0,0.3428,1,0.5275
+13034176755494,This is why you s,This is why you s,0,0,0.1209,0,0.4068
+11341069355931,After two months,After two months,1,1,0.569,1,0.5156
+11190444489215,@katieegagnon T,@USER T,0,0,0.1309,1,0.5231
+27122992182788,Asthma is such a,Asthma is such a,1,0,0.1992,1,0.5208
+12378455428870,I hope my baby d,I hope my baby d,0,0,0.1487,1,0.5685
+10139108955782,This is absolutely,This is absolutely,1,0,0.3361,0,0.4947
+12885303937471,Me: *tells a joke*,Me: *tells a joke*,0,0,0.048,0,0.4792
+11166088819232,@CriticalRole @,@USER @,1,0,0.4243,1,0.5188
+12384559612931,I spent the night t,I spent the night t,1,0,0.0777,0,0.3865
+12949813614014,@Supernova_tas,@USER,0,0,0.3428,1,0.5275
+14757377564039,This. Is. Everythin,This. Is. Everythin,1,0,0.1168,0,0.4017
+12054038286418,@MollieeDalee I,@USER I,0,0,0.0232,0,0.3857
+12885971894096,@noturrmother Y,@USER Y,1,0,0.1466,1,0.5189
+13257803801300,Having a kid with,Having a kid with,1,1,0.9441,1,0.6183
+13306757650175,@TrulyTafakari G,@USER G,1,0,0.1785,0,0.4624
+43660233567069,I never thought b,I never thought b,0,0,0.1162,0,0.4221
+10807896053377,Asthma is no joke,Asthma is no joke,1,0,0.2831,1,0.5511
+12838228567076,Next week is goin,Next week is goin,0,0,0.4428,0,0.4732
+14049843983537,That Black man k,That Black man k,0,0,0.0098,0,0.4369
+14792575594123,@Theresa_Engli,@USER,0,0,0.3428,1,0.5275
+11327459477741,@catturd2 I was,@USER I was,0,0,0.0292,0,0.4107
+12370180017668,@thatniggalong6,@USER,0,0,0.3428,1,0.5275
+12653457805058,My brother has a,My brother has a,0,0,0.0088,0,0.4946
+14714561042238,My baby might ha,My baby might ha,0,0,0.1317,1,0.6843
+14801659058920,@Tesco please te,@USER please te,1,0,0.3415,1,0.5006
+12453391275470,@DhotyaShield S,@USER S,1,0,0.1042,1,0.5859
+12872352001293,@Tricey_J_ My s,@USER My s,0,0,0.2738,1,0.6587
+14673800741398,@kadensmom4e,@USER,1,0,0.3428,1,0.5275
+14796428704622,@KweenJosie W,@USER W,0,0,0.3239,0,0.4744
+12660914289224,My 8YO has #aut,My 8YO has #aut,1,1,0.9408,1,0.6184
+14274525304270,@Silurker @verm,@USER,0,0,0.3428,1,0.5275
+11410912302748,Grand Falls moth,Grand Falls moth,0,0,0.3809,0,0.4582
+11465032219652,@shark_reef As,@USER As,1,0,0.108,1,0.5507
+12310243317796,Fr I remember wh,Fr I remember wh,0,0,0.0474,0,0.4106
+10871257181218,Asthma is trassss,Asthma is trassss,1,0,0.2572,1,0.5048
+12548150281313,I had an English t,I had an English t,0,0,0.0442,0,0.431
+10547990504138,“My child could g,“My child could g,0,0,0.0129,0,0.4979
+12547641069949,@FeralPeafowl V,@USER V,0,0,0.2376,0,0.4987
+13975654352859,I don’t understan,I don’t understan,1,0,0.0553,0,0.4287
+10418570698070,@thebrianapaige,@USER,1,0,0.3428,1,0.5275
+14896992942821,@chanel_ndc Als,@USER Als,1,0,0.2919,0,0.4761
+10390300210489,@ALeadingAce /,@USER /,0,0,0.0939,1,0.5053
+13447744419900,My man’s daught,My man’s daught,0,1,0.5176,1,0.6201
+12406017449602,they're both on a,they're both on a,1,0,0.166,0,0.4914
+14323254282581,My son getting a,My son getting a,1,1,0.8918,1,0.715
+10474466260030,I know this girl wi,I know this girl wi,0,0,0.0111,0,0.2852
+14868231143904,@njmkwilson my,@USER my,1,1,0.6222,1,0.6504
+13484278147105,As an overweight,As an overweight,0,0,0.4484,0,0.4491
+14099250695944,I personally feel c,I personally feel c,0,0,0.3928,1,0.5537
+14360253468481,A student was ma,A student was ma,0,0,0.0289,1,0.5088
+12638881761810,@ZacharyWhitte,@USER,1,0,0.3428,1,0.5275
+14338542041965,@LharaMullins T,@USER T,1,0,0.1309,1,0.5231
+12632089714160,@JHowardActor,@USER,1,0,0.3428,1,0.5275
+12167316409590,@EmeraldRuby3,@USER,1,0,0.3428,1,0.5275
+10055650844820,@OMGgemma @,@USER @,0,0,0.4243,1,0.5188
+12426712673432,@sadeziegler_ S,@USER S,1,0,0.1042,1,0.5859
+10054710943027,@danabadala @,@USER @,0,0,0.4243,1,0.5188
+12005668904201,This girl really sa,This girl really sa,0,0,0.0094,0,0.3511
+10664389479815,My 2 yo son was,My 2 yo son was,1,1,0.9224,1,0.7055
+10809258800991,I liked a @YouTu,I liked a @USER,0,0,0.0177,0,0.3883
+11878951100984,If you tell me you,If you tell me you,0,0,0.1314,0,0.4558
+14649960129976,All quality design,All quality design,0,0,0.1461,0,0.4908
+14909625498980,Teaching your kid,Teaching your kid,0,1,0.723,1,0.5302
+10655228273846,@JonahsMommy,@USER,0,0,0.3428,1,0.5275
+11412397815501,@Favored_Sir AD,@USER AD,0,0,0.0356,0,0.4361
+97589130468835,Also if you’d like,Also if you’d like,0,0,0.2159,0,0.3644
+11054997919774,imagine not want,imagine not want,0,0,0.0777,0,0.4883
+11449773039377,@Rhager1983 A,@USER A,1,0,0.0856,0,0.4911
+10213028324006,My moms cat as,My moms cat as,0,0,0.0115,1,0.5154
+12937571241919,@Sarahkitty2t10,@USER,0,0,0.3428,1,0.5275
+14404252072235,@RyanHendry94,@USER,0,0,0.3428,1,0.5275
+13726163980532,@realmamivee Y,@USER Y,0,0,0.1466,1,0.5189
+12504507173216,About to jump on,About to jump on,0,0,0.1037,0,0.4715
+13577690994435,@MattWalshBlog,@USER,0,0,0.3428,1,0.5275
+14222677620476,i have honestly b,i have honestly b,1,0,0.0408,0,0.4486
+12991612617169,@piccmeeprizes,@USER,1,0,0.3428,1,0.5275
+12395813780119,Am I over reactin,Am I over reactin,1,0,0.1597,0,0.419
+10321276843425,Why We Chose M,Why We Chose M,0,0,0.0248,0,0.453
+11105931286234,this kid in my clas,this kid in my clas,0,0,0.0119,0,0.4537
+12434953867208,@Autism @thism,@USER,1,0,0.3428,1,0.5275
+96142535462692,Is it possible for a,Is it possible for a,0,0,0.035,0,0.4968
+12362884664152,@AllisonRFloyd @,@USER @,0,0,0.4243,1,0.5188
+14238146151006,I don’t understan,I don’t understan,1,0,0.0553,0,0.4287
+14612749230165,@That1teddygirl,@USER,0,0,0.3428,1,0.5275
+11933242312260,@fitserbmomma,@USER,0,0,0.3428,1,0.5275
+13795337374368,@crazykarens M,@USER M,0,0,0.2579,1,0.574
+13956773394266,My five-year-old a,My five-year-old a,0,1,0.9103,1,0.5819
+10286215207158,@HoesWnt_MOO,@USER,0,0,0.3428,1,0.5275
+13972470420371,@nwi This broke,@USER This broke,1,0,0.1073,0,0.4087
+12527483158017,@JeffreeStar You,@USER You,1,1,0.7598,1,0.5388
+99477862484590,@TheGreatSimb,@USER,1,0,0.3428,1,0.5275
+12403355800908,@itssavannahhi @,@USER @,0,0,0.4243,1,0.5188
+10312129871415,One of the regula,One of the regula,0,0,0.1182,0,0.4305
+10360524668387,my daughter teet,my daughter teet,1,1,0.7104,1,0.6116
+12599340243253,@MbernadetteE,@USER,1,0,0.3428,1,0.5275
+11005382735360,@josievs It's eith,@USER It's eith,0,1,0.8517,1,0.5517
+67132028381115,There must be a,There must be a,1,0,0.0615,0,0.3587
+12845459292411,I have just discov,I have just discov,1,0,0.0379,0,0.4073
+13191273301664,The amount of tim,The amount of tim,1,0,0.1024,1,0.5037
+13449318211260,Asthmatic moms,Asthmatic moms,0,0,0.4635,0,0.4593
+12346466298750,@lauryn_breezy,@USER,1,0,0.3428,1,0.5275
+10117470076592,Ummm I think in,Ummm I think in,0,0,0.0666,0,0.3167
+10087058200983,VACCINATE YO,VACCINATE YO,0,0,0.0222,0,0.3979
+13155575648563,@upthetwerx By,@USER By,0,0,0.3105,0,0.4894
+11896656620645,If a child is non v,If a child is non v,0,0,0.0773,0,0.4777
+13066155394947,All I’m sayin is...,All I’m sayin is...,1,0,0.2418,0,0.4436
+14291133019888,"""ADHD hubs: """"I w""","ADHD hubs: ""I w",0,0,0.0129,0,0.3483
+12402856195002,@winterising11 S,@USER S,0,0,0.1042,1,0.5859
+10681861915672,Jenni Farley: Don,Jenni Farley: Don,0,0,0.0477,0,0.4378
+99902021339481,@armussoo I wa,@USER I wa,0,0,0.0284,0,0.3626
+10138513899639,An NCT friend re,An NCT friend re,0,0,0.0145,0,0.3212
+10163243755015,I opened the fridg,I opened the fridg,1,0,0.0389,0,0.3058
+10123312512467,“So you’d rather h,“So you’d rather h,0,0,0.0181,0,0.4358
+14650071776518,@elisekumar Oh,@USER Oh,1,0,0.3349,0,0.4668
+50618711141515,If you're a parent,If you're a parent,0,1,0.915,0,0.4741
+96765206505180,@InspiredPrayer,@USER,1,0,0.3428,1,0.5275
+94835562666890,@Reedsyroo @S,@USER,1,0,0.3428,1,0.5275
+11165968151078,The mother of a 1,The mother of a 1,0,0,0.0092,0,0.4315
+11011263332440,My 4yo has the fi,My 4yo has the fi,1,1,0.9376,1,0.6189
+13245309323852,@itsmeheythere,@USER,0,0,0.3428,1,0.5275
+10172005186601,@tayygib @leaac,@USER,1,0,0.3428,1,0.5275
+10740936519517,I make this girl la,I make this girl la,0,0,0.0164,0,0.317
+11539282444057,@CFOperations,@USER,0,0,0.3428,1,0.5275
+146305619883656, yr old son poss,yr old son poss,0,1,0.8734,1,0.6177
+12730055050830,@lilspice666 @0,@USER,0,0,0.3428,1,0.5275
+10331131134222,@ProjectWeHOP,@USER,0,0,0.3428,1,0.5275
+11385060986573,@Hollidai_ Some,@USER Some,0,0,0.2498,1,0.5118
+13910531283431,@yafavbluntmam,@USER,0,0,0.3428,1,0.5275
+12791872186330,@travellaney @s,@USER,0,0,0.3428,1,0.5275
+92298520989680,This little boy at t,This little boy at t,0,0,0.0124,0,0.416
+12197500922211,So I realized I’ll p,So I realized I’ll p,0,0,0.3183,0,0.3825
+99617958098461,Leo’s bitchass did,Leo’s bitchass did,1,0,0.028,0,0.4728
+12418155092445,Day 2 of isolation,Day 2 of isolation,1,0,0.3838,1,0.5122
+11787768114566,My child doesn't,My child doesn't,0,1,0.7268,1,0.5394
+10874001845675,Fleyrs Icegirl goe,Fleyrs Icegirl goe,0,0,0.0218,0,0.3991
+10277863344407,I HAVE to brag o,I HAVE to brag o,1,0,0.3661,0,0.4844
+12428445907359,@pulte @Jeffree,@USER,1,0,0.3428,1,0.5275
+10500828814214,Loose Women vi,Loose Women vi,0,0,0.0639,0,0.4602
+11231447562117,@MENnewsdesk,@USER,1,0,0.3428,1,0.5275
+12446063662888,My toddler has a,My toddler has a,1,1,0.9123,1,0.6168
+13852068030054,A lot of ppl are m,A lot of ppl are m,0,0,0.0797,0,0.473
+94767637790974,@JustinMcElroy,@USER,0,0,0.3428,1,0.5275
+58381853391578,MY DAUGHTER,MY DAUGHTER,0,0,0.2709,1,0.6173
+10566293928085,@hannahlbatt Th,@USER Th,1,1,0.5426,0,0.5
+11241488294885,@Rambo_Rayy I,@USER I,0,0,0.0232,0,0.3857
+14469787070385,Not to mention m,Not to mention m,1,0,0.3494,1,0.5072
+14774953423418,@jakecoco My 2,@USER My 2,1,0,0.3634,1,0.6236
+13800379499500,@JasonIsbell I ha,@USER I ha,1,0,0.026,0,0.4639
+14669308451558,having a toddler a,having a toddler a,0,1,0.9441,1,0.608
+13463231690664,@writersdelite @,@USER @,0,0,0.4243,1,0.5188
+12204907187051,Today I got to see,Today I got to see,0,0,0.2629,1,0.5399
+14001102838220,@blid911 @cupp,@USER,0,0,0.3428,1,0.5275
+11877718341393,i would find every,i would find every,1,0,0.0425,0,0.3897
+12339387835627,This AKC judge w,This AKC judge w,1,0,0.0215,0,0.3946
+13012389070367,@adamcarolla O,@USER O,1,0,0.3525,1,0.5419
+14796170305337,My kids just came,My kids just came,0,1,0.9138,1,0.5085
+95408504191887,Autism: Don't say,Autism: Don't say,0,0,0.1197,0,0.4478
+12411934782411,@ForgettableRN,@USER,0,0,0.3428,1,0.5275
+81689599095966,Getting harassed,Getting harassed,0,0,0.0744,0,0.4358
+10235689972650,Black girls are me,Black girls are me,0,0,0.096,0,0.397
+14914603458141,@chris_alcantar1,@USER,0,0,0.3428,1,0.5275
+13841432641990,@onetiredmama9,@USER,0,0,0.3428,1,0.5275
+12579323239006,@siridh1056 @m,@USER,0,0,0.3428,1,0.5275
+10177602519389,My partner’s son,My partner’s son,0,0,0.0255,1,0.7548
+13486659912916,@jinseiwastep @,@USER @,1,0,0.4243,1,0.5188
+12741788283493,@actualadultJD @,@USER @,0,0,0.4243,1,0.5188
+14791601938082,my 7yo is being t,my 7yo is being t,0,1,0.6501,1,0.5369
+10840861616672,@attachedmrsL t,@USER t,0,0,0.3365,1,0.5231
+14588076080521,@itsadollthxng L,@USER L,1,0,0.2614,0,0.4729
+12991539690091,@aaronraidersfa,@USER,1,0,0.3428,1,0.5275
